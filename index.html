@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#061421">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="Portafolio profesional de Alejandro Quispe — desarrollo de software, bases de datos Oracle y PostgreSQL, Data Warehouse y análisis de datos.">
+<title>Alejandro Quispe · Portafolio Profesional</title>
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<canvas id="circuit-bg"></canvas>
+<div class="grid-bg"></div>
+<div id="cursor-glow"></div>
+<div id="scroll-progress"></div>
+
+<header class="topbar">
+  <div class="brand">PORTAFOLIO<span>·</span>PROFESIONAL</div>
+  <nav class="toplinks">
+    <a href="#sobre-mi">SOBRE MÍ</a>
+    <a href="#habilidades">HABILIDADES</a>
+    <a href="#proyectos">PROYECTOS</a>
+    <a href="#contacto">CONTACTO</a>
+  </nav>
+  <button class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<nav class="mobile-menu" id="mobile-menu">
+  <a href="#sobre-mi">Sobre mí</a>
+  <a href="#habilidades">Habilidades</a>
+  <a href="#proyectos">Proyectos</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="inicio">
+  <div class="eyebrow">DESARROLLO DE SOFTWARE · BASES DE DATOS · ANÁLISIS DE DATOS</div>
+  <h1 class="title">BORIS CUEVAS<span class="accent">Desarrollador de Software</span></h1>
+  <p class="tagline" id="tagline-text" data-text="Diseño y construyo soluciones de software y datos: del código a la base de datos, del dato disperso al reporte que decide."></p>
+
+  <div class="orbit-wrap">
+    <div class="orbit-ring r2"></div>
+    <div class="orbit-ring r3"></div>
+    <div class="orbit-ring r4"></div>
+
+    <div class="seal">
+      <div class="seal-inner">A · Q<small>SOFTWARE &amp; DATA</small></div>
+    </div>
+
+    <a class="node n1" href="#sobre-mi"><div class="dot"></div><span>Sobre mí</span></a>
+    <a class="node n2" href="#habilidades"><div class="dot"></div><span>Habilidades</span></a>
+    <a class="node n3" href="#proyectos"><div class="dot"></div><span>Proyectos</span></a>
+    <a class="node n4" href="#sobre-mi"><div class="dot"></div><span>Experiencia</span></a>
+    <a class="node n5" href="#contacto"><div class="dot"></div><span>Contacto</span></a>
+    <a class="node n6" href="#proyectos"><div class="dot"></div><span>Github</span></a>
+    <a class="node n7" href="#habilidades"><div class="dot"></div><span>Herramientas</span></a>
+    <a class="node n8" href="#sobre-mi"><div class="dot"></div><span>Intereses</span></a>
+  </div>
+
+  <div class="scroll-cue"><span>DESPLAZAR</span><div class="bar"></div></div>
+</section>
+
+<!-- ================= SOBRE MI ================= -->
+<section id="sobre-mi">
+  <div class="section-head reveal"><span class="idx">01</span><h2>Sobre mí</h2><div class="rule"></div></div>
+  <div class="about-grid reveal">
+    <div class="avatar-box"></div>
+    <div>
+      <p>Soy <strong>desarrollador de software</strong> con experiencia en construcción de aplicaciones, diseño de bases de datos y análisis de información para la toma de decisiones.</p>
+      <p>He trabajado en el ciclo completo del dato: desde el desarrollo de sistemas con <strong>Java, PHP, C#, Node.js y Python</strong>, hasta el diseño de modelos en <strong>Oracle y PostgreSQL</strong> y la construcción de soluciones de <strong>Data Warehouse</strong> para análisis y reportería.</p>
+      <div class="facts">
+        <div class="fact"><div class="label">ESPECIALIDAD</div><div class="value">Software &amp; Datos</div></div>
+        <div class="fact"><div class="label">BASES DE DATOS</div><div class="value">Oracle · PostgreSQL</div></div>
+        <div class="fact"><div class="label">CIUDAD</div><div class="value">La Paz, Bolivia</div></div>
+        <div class="fact"><div class="label">DISPONIBILIDAD</div><div class="value">Tiempo completo</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HABILIDADES ================= -->
+<section id="habilidades">
+  <div class="section-head reveal"><span class="idx">02</span><h2>Habilidades</h2><div class="rule"></div></div>
+  <div class="skills reveal-stagger">
+    <div class="skill-chip"><img class="ico" src="img/icon-terminal.svg" alt=""> Java</div>
+    <div class="skill-chip"><img class="ico" src="img/icon-terminal.svg" alt=""> PHP</div>
+    <div class="skill-chip"><img class="ico" src="img/icon-terminal.svg" alt=""> C#</div>
+    <div class="skill-chip"><img class="ico" src="img/icon-server.svg" alt=""> Node.js</div>
+    <div class="skill-chip"><img class="ico" src="img/icon-terminal.svg" alt=""> Python</div>
+    <div class="skill-chip"><img class="ico" src="img/icon-code.svg" alt=""> CSS / HTML</div>
+    <div class="skill-chip"><img class="ico" src="img/icon-database.svg" alt=""> Oracle</div>
+    <div class="skill-chip"><img class="ico" src="img/icon-database.svg" alt=""> PostgreSQL</div>
+    <div class="skill-chip"><img class="ico" src="img/icon-chip.svg" alt=""> Data Warehouse</div>
+    <div class="skill-chip"><img class="ico" src="img/icon-analytics.svg" alt=""> Análisis de Datos</div>
+    <div class="skill-chip"><img class="ico" src="img/icon-branch.svg" alt=""> Git / GitHub</div>
+    <div class="skill-chip"><img class="ico" src="img/icon-os.svg" alt=""> Linux</div>
+  </div>
+</section>
+
+<!-- ================= PROYECTOS ================= -->
+<section id="proyectos">
+  <div class="section-head reveal"><span class="idx">03</span><h2>Proyectos</h2><div class="rule"></div></div>
+  <div class="proj-grid reveal-stagger">
+    <div class="proj-card">
+      <div class="tag">SISTEMA EMPRESARIAL</div>
+      <h3>Plataforma de Gestión</h3>
+      <p>Sistema backoffice desarrollado en Java y PostgreSQL para el control de procesos operativos de una organización.</p>
+    </div>
+    <div class="proj-card">
+      <div class="tag">DATA WAREHOUSE</div>
+      <h3>Modelo de Reportería</h3>
+      <p>Diseño de un Data Warehouse sobre Oracle para consolidar información y alimentar tableros de análisis.</p>
+    </div>
+    <div class="proj-card">
+      <div class="tag">API &amp; INTEGRACIÓN</div>
+      <h3>Servicio de Integración</h3>
+      <p>API construida con Node.js y PHP para conectar sistemas internos e intercambiar datos entre plataformas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACTO ================= -->
+<section id="contacto">
+  <div class="section-head reveal"><span class="idx">04</span><h2>Contacto</h2><div class="rule"></div></div>
+  <div class="contact-box reveal">
+    <h2>Hablemos</h2>
+    <p>¿Tienes un proyecto, una consulta o quieres colaborar? Escríbeme.</p>
+    <div class="contact-links">
+      <a href="mailto:borismar2001@yahoo.es"><img class="ico" src="img/icon-mail.svg" alt="">EMAIL</a>
+      <a href="https://github.com/" target="_blank" rel="noopener"><img class="ico" src="img/icon-repo.svg" alt="">GITHUB</a>
+      <a href="https://linkedin.com/" target="_blank" rel="noopener"><img class="ico" src="img/icon-network.svg" alt="">LINKEDIN</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 BORIS MARCELO CUEVAS LUNA — PORTAFOLIO PROFESIONAL</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
